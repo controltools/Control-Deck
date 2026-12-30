@@ -27,7 +27,7 @@ if (!token) {
 }
 
 const tag = 'v' + pkg.version;
-const SLUG = 'Cio-Bey-22/Control-Deck';
+const SLUG = 'controltools/Control-Deck';
 let started = false; // a release that an earlier run left half done: this run finishes it
 try {
   const names = JSON.parse(gh(['release', 'view', tag, '--repo', SLUG, '--json', 'assets'])).assets.map((a) => a.name);

@@ -1,7 +1,7 @@
 'use strict';
 // Add-ons, the gallery and sharing designs. Loaded after editor.js and uses its helpers (h, edit, api, openModal…).
 
-const REPO = 'https://github.com/Cio-Bey-22/Control-Deck';
+const REPO = 'https://github.com/controltools/Control-Deck';
 DeckWidgets.ui.addonAsk = (w, op, value) => (op === 'get' ? api('POST', '/api/editor/addon-get', { k: w.tk, value }) : Promise.resolve({ ok: true })); // the preview saves nothing
 
 async function loadAddons() {

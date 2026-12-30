@@ -15,7 +15,7 @@ Telefon ya da tablet sadece "şu butona basıldı" der. Hangi butonun ne yaptı�
 
 ## 1. Kurulum
 
-1. [Releases](https://github.com/Cio-Bey-22/Control-Deck/releases) sayfasından `Control-Deck-Kurulum-x.y.z.exe` dosyasını indir ve çalıştır.
+1. [Releases](https://github.com/controltools/Control-Deck/releases) sayfasından `Control-Deck-Kurulum-x.y.z.exe` dosyasını indir ve çalıştır.
 2. Windows "Bilgisayarınız korundu" (SmartScreen) derse: **Ek bilgi → Yine de çalıştır**. Uygulama imzalı olmadığı için bu uyarı çıkar.
 3. Kurulum birkaç saniye sürer, sonra uygulama açılır. Masaüstüne ve Başlat menüsüne kısayol eklenir.
 4. Windows Güvenlik Duvarı sorarsa **Özel ağlar** işaretliyken **İzin ver**.
@@ -493,3 +493,7 @@ Kurulu uygulamalar yeni sürümü birkaç saat içinde kendiliğinden bulur. Oto
 | `varsayilan-butonlar.json` | İlk kurulumda gelen örnek butonlar |
 | `galeri/` | Uygulamadaki galeride görünen tasarımlar ve eklentiler |
 | `scripts/` | Simge ve `public/awake.js` üretme, sürüm yayımlama ve galeri denetimi (`node scripts/galeri.js`) |
+
+## Lisans
+
+Control Deck açık kaynaktır, [MIT lisansı](LICENSE) ile dağıtılır: kodu inceleyebilir, değiştirebilir ve paylaşabilirsin.

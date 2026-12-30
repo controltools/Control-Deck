@@ -1,13 +1,13 @@
 {
   "name": "control-deck",
   "productName": "Control Deck",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "description": "iPad / telefon için Stream Deck benzeri buton paneli",
   "main": "app/main.js",
   "author": "Control",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "private": true,
-  "repository": "github:Cio-Bey-22/Control-Deck",
+  "repository": "github:controltools/Control-Deck",
   "scripts": {
     "start": "electron .",
     "server": "node server.js",
@@ -64,7 +64,7 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "Cio-Bey-22",
+        "owner": "controltools",
         "repo": "Control-Deck",
         "releaseType": "release"
       }
