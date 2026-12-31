@@ -1,0 +1,42 @@
+name: Test
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      # the tests need no Electron window, so no install scripts are run
+      - run: npm ci --ignore-scripts
+      - run: npm test
+
+  # every file of the gallery passes the app's own check, and liste.json was made from them;
+  # the output lists what each design would run on somebody's PC
+  galeri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: node scripts/galeri.js
+      - run: git diff --exit-code -- galeri/liste.json

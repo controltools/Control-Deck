@@ -445,10 +445,13 @@ Gerekenler: Node.js 22+ ve (yayımlamak için) GitHub CLI (`gh auth login`).
 npm install
 npm start            # uygulamayı geliştirme modunda açar
 npm run server       # sadece sunucu, pencere yok (http://127.0.0.1:7700/editor)
+npm test             # testler (birkaç saniye; tuş göndermez, butonların değişmez)
 npm run dist         # dist\ klasörüne kurulum dosyası yapar, yayımlamaz
 ```
 
-Test için ayrı bir veri klasörü: `DECK_DATA` (uygulama o zaman Windows ile başlamaz), `DECK_PORT`, `DECK_HOST`.
+GitHub'a her gönderişte testler Windows ve Linux'ta çalışır, galerideki dosyalar da denetlenir (`.github/workflows/test.yml`).
+
+Elle denemek için ayrı bir veri klasörü: `DECK_DATA` (uygulama o zaman Windows ile başlamaz), `DECK_PORT`, `DECK_HOST`.
 
 ### Yeni sürüm yayımlamak
 
@@ -492,6 +495,7 @@ Kurulu uygulamalar yeni sürümü birkaç saat içinde kendiliğinden bulur. Oto
 | `public/` | Telefonda ve tablette açılan panel (iPad mini 2'deki Safari 12 ile de çalışsın diye düz JavaScript) |
 | `varsayilan-butonlar.json` | İlk kurulumda gelen örnek butonlar |
 | `galeri/` | Uygulamadaki galeride görünen tasarımlar ve eklentiler |
+| `test/` | Testler: PIN ve sunucu, eylemler, tasarım paylaşma, eklentiler, kurallar |
 | `scripts/` | Simge ve `public/awake.js` üretme, sürüm yayımlama ve galeri denetimi (`node scripts/galeri.js`) |
 
 ## Lisans
